@@ -1,0 +1,12 @@
+@{ ViewData["Title"] = "Скачать файл"; }
+<div id="page" data-token="@ViewData["Token"]"></div>
+<div class="card narrow">
+    <h1>Вам отправили файл</h1>
+    <div id="msg" class="msg"></div>
+    <div id="info" hidden>
+        <h2 id="name"></h2>
+        <p id="details" class="muted"></p>
+        <a id="btn" class="btn primary" href="#">Скачать</a>
+    </div>
+</div>
+@section Scripts { <script src="/js/share.js"></script> }

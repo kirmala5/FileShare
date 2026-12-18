@@ -1,0 +1,11 @@
+@{ ViewData["Title"] = "Загрузка файлов"; }
+<h1>Загрузка файлов</h1>
+<div class="card">
+    <div id="drop" class="dropzone">
+        <p>Перетащите файлы сюда или <label class="link">выберите<input id="picker" type="file" multiple hidden /></label></p>
+        <p class="muted">Максимум 100 МБ на файл. Разрешены: pdf, docx, xlsx, pptx, png, jpg, gif, zip, txt.</p>
+    </div>
+    <div id="queue"></div>
+    <p><a href="/files">← К списку файлов</a></p>
+</div>
+@section Scripts { <script src="/js/upload.js"></script> }

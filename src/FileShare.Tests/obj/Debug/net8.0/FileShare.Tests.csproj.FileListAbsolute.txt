@@ -1,0 +1,6 @@
+C:\Projects\FileShare_email\src\FileShare.Tests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_FileShare.Tests
+C:\Projects\FileShare_email\src\FileShare.Tests\obj\Debug\net8.0\FileShare.Tests.csproj.AssemblyReference.cache
+C:\Projects\FileShare_email\src\FileShare.Tests\obj\Debug\net8.0\FileShare.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\FileShare_email\src\FileShare.Tests\obj\Debug\net8.0\FileShare.Tests.AssemblyInfoInputs.cache
+C:\Projects\FileShare_email\src\FileShare.Tests\obj\Debug\net8.0\FileShare.Tests.AssemblyInfo.cs
+C:\Projects\FileShare_email\src\FileShare.Tests\obj\Debug\net8.0\FileShare.Tests.csproj.CoreCompileInputs.cache

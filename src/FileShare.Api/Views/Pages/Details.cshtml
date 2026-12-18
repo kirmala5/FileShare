@@ -1,0 +1,29 @@
+@{ ViewData["Title"] = "Файл"; }
+<div id="page" data-id="@ViewData["Id"]"></div>
+<p><a href="/files">← К списку файлов</a></p>
+<div id="msg" class="msg"></div>
+<div id="content" class="card" hidden>
+    <h1 id="name"></h1>
+    <div id="preview"></div>
+    <dl id="meta" class="meta"></dl>
+    <div class="row">
+        <button id="btnDownload" class="btn primary">Скачать</button>
+        <button id="btnRename" class="btn">Переименовать</button>
+        <button id="btnDelete" class="btn danger">Удалить</button>
+    </div>
+</div>
+<div id="shareCard" class="card" hidden>
+    <h2>Поделиться</h2>
+    <form id="shareForm" class="row">
+        <label>Срок, мин <input name="minutes" type="number" min="1" max="525600" value="1440" /></label>
+        <label>Макс. скачиваний <input name="max" type="number" min="1" placeholder="без лимита" /></label>
+        <button class="btn primary" type="submit">Создать публичную ссылку</button>
+    </form>
+    <table class="table"><thead><tr><th>Ссылка</th><th>Действует до</th><th>Скачано</th><th>Статус</th></tr></thead><tbody id="links"></tbody></table>
+    <button id="btnRevoke" class="btn">Отозвать все ссылки</button>
+</div>
+<div id="logCard" class="card" hidden>
+    <h2>Журнал скачиваний</h2>
+    <table class="table"><thead><tr><th>Когда</th><th>Кто</th><th>IP</th><th>Способ</th></tr></thead><tbody id="log"></tbody></table>
+</div>
+@section Scripts { <script src="/js/details.js"></script> }

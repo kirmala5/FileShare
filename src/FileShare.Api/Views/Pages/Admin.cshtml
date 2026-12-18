@@ -1,0 +1,15 @@
+@{ ViewData["Title"] = "Администрирование"; }
+<div class="row between">
+    <h1>Панель администратора</h1>
+    <button id="btnCleanup" class="btn">Запустить очистку</button>
+</div>
+<div id="msg" class="msg"></div>
+<div id="stats" class="stats"></div>
+<div class="card">
+    <h2>Пользователи</h2>
+    <table class="table">
+        <thead><tr><th>Логин</th><th>Роль</th><th>Файлов</th><th>Занято</th><th>Создан</th><th>Статус</th><th></th></tr></thead>
+        <tbody id="users"></tbody>
+    </table>
+</div>
+@section Scripts { <script src="/js/admin.js"></script> }

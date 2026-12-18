@@ -1,0 +1,18 @@
+Архив подготовлен для отправки по e-mail: почтовые сервисы блокируют файлы .js,
+поэтому JavaScript-файлы Web-интерфейса переименованы в *.js.txt.
+
+ПЕРЕД ЗАПУСКОМ верните расширения в папке src/FileShare.Api/wwwroot/js:
+
+  Windows (PowerShell):
+    cd src\FileShare.Api\wwwroot\js
+    Get-ChildItem *.js.txt | Rename-Item -NewName { $_.Name -replace '\.txt$','' }
+
+  Windows (cmd):
+    cd src\FileShare.Api\wwwroot\js
+    ren *.js.txt *.js
+
+  Linux / macOS:
+    cd src/FileShare.Api/wwwroot/js
+    for f in *.js.txt; do mv "$f" "${f%.txt}"; done
+
+Дальше: dotnet restore, затем dotnet run --project src/FileShare.Api (подробности в README.md).

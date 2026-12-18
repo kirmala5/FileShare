@@ -1,0 +1,30 @@
+@{ ViewData["Title"] = "Мои файлы"; }
+<div class="row between">
+    <h1>Личный кабинет — мои файлы</h1>
+    <a class="btn primary" href="/files/upload">Загрузить файл</a>
+</div>
+<div class="card">
+    <form id="searchForm" class="row">
+        <input id="search" placeholder="Поиск по имени…" />
+        <select id="sort">
+            <option value="date">По дате</option>
+            <option value="name">По имени</option>
+            <option value="size">По размеру</option>
+        </select>
+        <select id="order">
+            <option value="true">Сначала новые / большие</option>
+            <option value="false">Сначала старые / малые</option>
+        </select>
+        <button class="btn" type="submit">Найти</button>
+    </form>
+    <div id="msg" class="msg"></div>
+    <table class="table">
+        <thead><tr><th>Имя</th><th>Размер</th><th>Загружен</th><th>Доступ</th><th></th></tr></thead>
+        <tbody id="rows"></tbody>
+    </table>
+    <div class="row between">
+        <span id="total" class="muted"></span>
+        <div class="row"><button id="prev" class="btn">←</button><span id="pageInfo"></span><button id="next" class="btn">→</button></div>
+    </div>
+</div>
+@section Scripts { <script src="/js/files.js"></script> }

@@ -1,0 +1,58 @@
+2026-12-18 13:02:31.307 +09:00 [INF] Зарегистрирован пользователь admin ("47f3f43b-8c9a-4de3-989f-4d2f4395c5da") с ролью Admin
+2026-12-18 13:02:31.339 +09:00 [WRN] Создан администратор по умолчанию «admin». Смените пароль в production!
+2026-12-18 13:02:31.755 +09:00 [INF] Now listening on: http://127.0.0.1:5187
+2026-12-18 13:02:31.756 +09:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-18 13:02:31.756 +09:00 [INF] Hosting environment: Production
+2026-12-18 13:02:31.757 +09:00 [INF] Content root path: C:\Projects\FileShare_email\src\FileShare.Api
+2026-12-18 13:02:33.621 +09:00 [INF] HTTP GET /swagger/index.html responded 200 in 65.3845 ms
+2026-12-18 13:02:33.970 +09:00 [INF] Вход пользователя admin ("47f3f43b-8c9a-4de3-989f-4d2f4395c5da")
+2026-12-18 13:02:33.982 +09:00 [INF] HTTP POST /api/auth/login responded 200 in 299.9108 ms
+2026-12-18 13:03:32.694 +09:00 [INF] Зарегистрирован пользователь admin ("8a02f570-5b1d-4a34-9355-cbef9abadeef") с ролью Admin
+2026-12-18 13:03:32.723 +09:00 [WRN] Создан администратор по умолчанию «admin». Смените пароль в production!
+2026-12-18 13:03:32.835 +09:00 [INF] Now listening on: http://localhost:5000
+2026-12-18 13:03:32.836 +09:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-18 13:03:32.837 +09:00 [INF] Hosting environment: Production
+2026-12-18 13:03:32.837 +09:00 [INF] Content root path: C:\Projects\FileShare_email\src\FileShare.Api
+2026-12-18 13:03:45.355 +09:00 [INF] Application is shutting down...
+2026-12-18 13:07:33.468 +09:00 [INF] Now listening on: http://localhost:5000
+2026-12-18 13:07:33.494 +09:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-18 13:07:33.495 +09:00 [INF] Hosting environment: Production
+2026-12-18 13:07:33.495 +09:00 [INF] Content root path: C:\Projects\FileShare_email\src\FileShare.Api
+2026-12-18 13:07:37.219 +09:00 [INF] HTTP GET / responded 302 in 52.0536 ms
+2026-12-18 13:07:37.401 +09:00 [INF] HTTP GET /files responded 200 in 172.0772 ms
+2026-12-18 13:07:37.432 +09:00 [INF] HTTP GET /css/site.css responded 200 in 25.3156 ms
+2026-12-18 13:07:37.432 +09:00 [INF] HTTP GET /js/app.js responded 200 in 25.1768 ms
+2026-12-18 13:07:37.432 +09:00 [INF] HTTP GET /js/files.js responded 200 in 22.8436 ms
+2026-12-18 13:07:37.736 +09:00 [INF] HTTP GET /login responded 200 in 10.3784 ms
+2026-12-18 13:07:37.789 +09:00 [INF] HTTP GET /js/login.js responded 200 in 0.8717 ms
+2026-12-18 13:07:37.802 +09:00 [INF] HTTP GET /favicon.ico responded 404 in 0.8149 ms
+2026-12-18 13:07:43.592 +09:00 [INF] Вход пользователя admin ("8a02f570-5b1d-4a34-9355-cbef9abadeef")
+2026-12-18 13:07:43.604 +09:00 [INF] HTTP POST /api/auth/login responded 200 in 236.0972 ms
+2026-12-18 13:07:43.612 +09:00 [INF] HTTP GET /files responded 200 in 0.9029 ms
+2026-12-18 13:07:43.629 +09:00 [INF] HTTP GET /css/site.css responded 304 in 1.2021 ms
+2026-12-18 13:07:43.884 +09:00 [INF] HTTP GET /api/files responded 200 in 250.4129 ms
+2026-12-18 13:07:44.835 +09:00 [INF] HTTP GET /files/upload responded 200 in 7.1040 ms
+2026-12-18 13:07:44.839 +09:00 [INF] HTTP GET /js/upload.js responded 200 in 0.6609 ms
+2026-12-18 13:07:48.420 +09:00 [INF] Очистка: старт
+2026-12-18 13:07:48.594 +09:00 [INF] Очистка завершена: просроченных ссылок 0, файлов по истёкшим ссылкам 0, мягко удалённых 0, записей без файла 0, файлов без записи 0, временных 0
+2026-12-18 13:07:50.503 +09:00 [INF] Загрузка: пользователь "8a02f570-5b1d-4a34-9355-cbef9abadeef" файл "2e0df322-0ad9-4520-b034-7b750bdbb47a" «Егоров Григорий и Баайкут Уйгун.zip» 198520 байт, IP ::1
+2026-12-18 13:07:50.520 +09:00 [INF] HTTP POST /api/files responded 201 in 332.2377 ms
+2026-12-18 13:07:52.805 +09:00 [INF] HTTP GET /files responded 200 in 0.5448 ms
+2026-12-18 13:07:52.817 +09:00 [INF] HTTP GET /css/site.css responded 304 in 0.4539 ms
+2026-12-18 13:07:52.902 +09:00 [INF] HTTP GET /api/files responded 200 in 7.1218 ms
+2026-12-18 13:07:55.406 +09:00 [INF] HTTP GET /api/files responded 200 in 5.8635 ms
+2026-12-18 13:18:23.193 +09:00 [INF] HTTP GET /files/upload responded 200 in 0.8892 ms
+2026-12-18 13:18:23.198 +09:00 [INF] HTTP GET /css/site.css responded 304 in 0.2578 ms
+2026-12-18 13:18:25.980 +09:00 [INF] Загрузка: пользователь "8a02f570-5b1d-4a34-9355-cbef9abadeef" файл "09e1f732-f58a-4d02-b635-b5d172ed4ed8" «27.10.docx» 1237829 байт, IP ::1
+2026-12-18 13:18:25.982 +09:00 [INF] HTTP POST /api/files responded 201 in 235.6153 ms
+2026-12-18 13:18:27.479 +09:00 [INF] HTTP GET /files/09e1f732-f58a-4d02-b635-b5d172ed4ed8 responded 200 in 7.8365 ms
+2026-12-18 13:18:27.486 +09:00 [INF] HTTP GET /js/details.js responded 200 in 1.0494 ms
+2026-12-18 13:18:27.531 +09:00 [INF] HTTP GET /api/files/09e1f732-f58a-4d02-b635-b5d172ed4ed8 responded 200 in 42.4013 ms
+2026-12-18 13:18:27.617 +09:00 [INF] HTTP GET /api/files/09e1f732-f58a-4d02-b635-b5d172ed4ed8/downloads responded 200 in 33.4340 ms
+2026-12-18 13:18:30.121 +09:00 [INF] HTTP GET /files responded 200 in 0.7025 ms
+2026-12-18 13:18:30.156 +09:00 [INF] HTTP GET /api/files responded 200 in 2.4118 ms
+2026-12-18 13:18:32.346 +09:00 [INF] Удаление (мягкое): пользователь "8a02f570-5b1d-4a34-9355-cbef9abadeef" файл "2e0df322-0ad9-4520-b034-7b750bdbb47a" «Егоров Григорий и Баайкут Уйгун.zip», IP ::1
+2026-12-18 13:18:32.348 +09:00 [INF] HTTP DELETE /api/files/2e0df322-0ad9-4520-b034-7b750bdbb47a responded 204 in 65.6149 ms
+2026-12-18 13:18:32.353 +09:00 [INF] HTTP GET /api/files responded 200 in 2.3731 ms
+2026-12-18 13:18:33.004 +09:00 [INF] Скачивание: пользователь "8a02f570-5b1d-4a34-9355-cbef9abadeef" файл "09e1f732-f58a-4d02-b635-b5d172ed4ed8" «27.10.docx», IP ::1
+2026-12-18 13:18:33.017 +09:00 [INF] HTTP GET /api/files/09e1f732-f58a-4d02-b635-b5d172ed4ed8/download responded 200 in 146.4796 ms

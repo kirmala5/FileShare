@@ -1,0 +1,12 @@
+@{ ViewData["Title"] = "Вход"; }
+<div class="card narrow">
+    <h1>Вход</h1>
+    <form id="form">
+        <label>Логин <input name="username" required autocomplete="username" /></label>
+        <label>Пароль <input name="password" type="password" required autocomplete="current-password" /></label>
+        <button type="submit" class="btn primary">Войти</button>
+        <div id="msg" class="msg"></div>
+    </form>
+    <p>Нет аккаунта? <a href="/register">Зарегистрироваться</a></p>
+</div>
+@section Scripts { <script src="/js/login.js"></script> }
